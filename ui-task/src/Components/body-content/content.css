@@ -1,0 +1,60 @@
+.Content{
+    width: 1000px;
+    height: 100%;
+    background-color: white;
+    margin-top: 10px;
+    display: flex;
+    margin-left: 20px;
+    border-radius: 5px;
+}
+.Rahul-content{
+    margin-left: 20px;
+}
+
+.rahul-text{
+    margin-top: -100px;
+    color: white;
+    width: 400px;
+    margin-left: 10px;
+}
+h4{
+    margin-top: 5px;
+    
+    
+}
+hr{
+    width: 100%;
+    margin-top: 5px;
+}
+.rahul-content2{
+    margin-top: 35px;
+}
+.img1, .img2, .img3{
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+    border-radius: 3px;
+    
+}
+.img1-text,.img2-text,.img3-text{
+    margin-left: 8px;
+}
+h6{
+    margin-top: -30px;
+}
+p{
+    margin-top: 10px;
+}
+.latest{
+    margin-left: 20px;
+}
+.latest h6{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.image1,.image2{
+    margin-top: 10px;
+}
+.text1 img{
+    margin-top: 10px;
+}

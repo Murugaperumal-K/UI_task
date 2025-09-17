@@ -1,0 +1,137 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    overflow-x: hidden;
+}
+.img img{
+    width: 970px;
+    height: 250px;
+    margin-left: 250px;
+    margin-top: -10px;
+}
+.items{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    Width :100%;
+    height : 45.69px;
+    /* margin-top: 290.27px; */
+    margin-left: 40.54px;
+
+}
+.items img{
+    width: 14.32px;
+    height: 14.12px;
+    margin-top: 310.39px;
+    margin-left: 30px;
+}
+.items input{
+    outline: none;
+    border: none;
+    width: 85.59px;
+    height: 16.14px;
+    margin-top: 310.39px;
+    margin-left: 32.71px;
+
+}
+.logo img{
+    width: 285px;
+    height: 77px;
+}
+.buttons{
+    margin-top: 310.39px;
+    margin-right: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right:100px ;
+    
+    
+
+}
+/* .buttons button{
+    width: 167px;
+    height: 34px;
+    border-radius: 5px;
+
+
+} */
+.buttons .subs{
+    border: none;
+    outline: none;
+    padding: 20px;
+    background-color: #e21b22;
+    color: white;
+    align-items: center;
+    font-size: 15px;
+    border-radius: 5px;
+}
+.buttons .sign-in{
+    padding: 20px;
+    border: none;
+    outline: none;
+    margin: 5px;
+    font-size: 15px;
+    border-radius: 5px;
+    background-color: #ececec;
+}
+.navbar{
+    width: 1550px;
+    margin-top: 195px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e8e8e8;
+    padding: 20px;
+}
+.vector2{
+    margin-left: 15px;
+}
+.nav-items ul{
+    display: flex;
+    
+}
+.list-items li{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-left: 40px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.date{
+    display: flex;
+    gap: 5px;
+}
+.second-nav{
+    background-color: #e8e8e8;
+}
+.second-nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.second-nav ul li{
+    margin-left: 25px;
+    color: #595959;
+}
+.images{
+    background-color: #e8e8e8;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+}
+.hotspot, .AI,.shipping
+{
+    display: flex;
+    background-color: whitesmoke;
+    padding: 20px;
+    border-radius: 5px;
+    width: 375px;
+    gap: 5px;
+    margin-top: 15px;
+}
